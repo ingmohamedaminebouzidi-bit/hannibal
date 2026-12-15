@@ -224,7 +224,14 @@ validées et historisées), ou partez d'un export JSON.
 
 - Thème sombre défini par les variables CSS en tête de `public/css/app.css` (`--bg`, `--surface`, `--primary` = or du logo, `--on-primary` = texte posé sur l'or). Le mode « contraste élevé » et l'impression (fond blanc) ont leurs propres valeurs.
 - Logo de l'application : `public/icons/logo-source.jpg` → `node scripts/make-icons.js` régénère les icônes.
+- Filigrane : `public/icons/watermark.webp` (logo sur fond transparent, généré par `scripts/make-icons.js`), affiché à 10 % d'opacité (`.watermark img { opacity: .1 }` dans `app.css`) ; masqué en contraste élevé et à l'impression.
 - Logo de l'État : déposer le fichier officiel (fourni ou autorisé par l'autorité compétente) dans `public/icons/logo-etat.png` (carré, fond transparent), puis cocher « Afficher le logo de l'État » dans **Administration → Paramètres**. Il s'affiche à gauche du logo Hannibal. Il n'apparaît jamais dans la démo statique (`npm run build:demo`), qui n'est pas un site officiel.
+
+### Publication sur GitHub
+
+- `.github/workflows/pages.yml` : à chaque push sur `main`, GitHub Actions vérifie les données (`check-data`), lance les tests, construit la démo statique et la publie sur **GitHub Pages** (`https://<compte>.github.io/hannibal/`).
+- Activation (une seule fois) : dans le dépôt, **Settings → Pages → Source : GitHub Actions**.
+- La démo Pages ne contient que la partie publique. L'administration nécessite le serveur Node (`npm start`) sur un hébergement (VPS, Render, Railway…).
 
 ## 5. API
 

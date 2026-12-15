@@ -22,7 +22,7 @@ const modules = ORDER.map((name) => {
   return `__m.${name} = (() => {\n${src}\nreturn { ${exported.join(', ')} };\n})();`;
 }).join('\n');
 
-const data = { version: 'démo', content: publicContent(content), logo: png('icons/logo-96.png') };
+const data = { version: 'démo', content: publicContent(content), logo: png('icons/logo-96.png'), watermark: `data:image/webp;base64,${fs.readFileSync('public/icons/watermark.webp').toString('base64')}` };
 const json = JSON.stringify(data).replace(/</g, '\\u003c');
 const css = pub('css/app.css');
 const iconPng = png('icons/icon-192.png');

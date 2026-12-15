@@ -11,6 +11,7 @@ const TYPES = {
   '.webmanifest': 'application/manifest+json; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
+  '.webp': 'image/webp',
   '.ico': 'image/x-icon',
   '.txt': 'text/plain; charset=utf-8',
 };
@@ -49,7 +50,7 @@ export function createStatic(publicDir) {
     const headers = {
       'Content-Type': e.type,
       ETag: e.etag,
-      'Cache-Control': e.ext === '.png' ? 'public, max-age=604800' : 'no-cache',
+      'Cache-Control': (e.ext === '.png' || e.ext === '.webp') ? 'public, max-age=604800' : 'no-cache',
       Vary: 'Accept-Encoding',
     };
     if (req.headers['if-none-match'] === e.etag) {

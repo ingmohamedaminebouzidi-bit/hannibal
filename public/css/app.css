@@ -79,6 +79,14 @@ html[data-contrast="high"] a { color: var(--primary); }
 .icon { width: 1.4em; height: 1.4em; flex: none; vertical-align: middle; }
 [dir="rtl"] .flip { transform: scaleX(-1); }
 
+/* ---------- filigrane : logo Hannibal à 10 % ---------- */
+.watermark {
+  position: fixed; inset: 0; z-index: 15; pointer-events: none;
+  display: grid; place-items: center;
+}
+.watermark img { width: min(72vw, 440px); height: auto; opacity: .1; user-select: none; }
+html[data-contrast="high"] .watermark { display: none; }
+
 /* ---------- barre du haut ---------- */
 .topbar {
   position: sticky; top: 0; z-index: 20;
@@ -303,7 +311,7 @@ footer.site { max-width: 760px; margin: 2rem auto 1rem; padding: 0 1rem; font-si
     color-scheme: light;
   }
   body { background: #fff; color: #111; padding: 0; font-size: 11pt; }
-  .topbar, .bottomnav, .a11y-panel, .actions, .no-print, footer.site, #toast, .skip, .back { display: none !important; }
+  .watermark, .topbar, .bottomnav, .a11y-panel, .actions, .no-print, footer.site, #toast, .skip, .back { display: none !important; }
   main { max-width: none; padding: 0; }
   .card { box-shadow: none; break-inside: avoid; }
   a { color: #000; text-decoration: none; }

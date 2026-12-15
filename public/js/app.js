@@ -125,6 +125,8 @@ function renderShell() {
     header, panel,
     h('main', { id: 'main', tabindex: '-1' }),
     footer, bottom,
+    h('div', { class: 'watermark', 'aria-hidden': 'true' },
+      h('img', { src: (STATIC && STATIC.watermark) || '/icons/watermark.webp', alt: '', width: '330', height: '430' })),
     h('div', { id: 'toast', role: 'status', 'aria-live': 'polite' }));
 }
 
