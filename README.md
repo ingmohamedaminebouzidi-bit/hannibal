@@ -2,7 +2,7 @@
 
 <img src="public/icons/icon-192.png" alt="Logo Hannibal : cuirasse punique de Ksour Essaf" width="96">
 
-**Démo en ligne (partie publique) :** https://ingmohamedaminebouzidi-bit.github.io/hannibal/ — code QR : [`docs/qr/qr-hannibal-affiche.png`](docs/qr/qr-hannibal-affiche.png)
+**Démo en ligne (partie publique) :** https://raw.githack.com/ingmohamedaminebouzidi-bit/hannibal/main/demo/index.html (GitHub Pages, une fois activé : https://ingmohamedaminebouzidi-bit.github.io/hannibal/) — code QR : [`docs/qr/qr-hannibal-affiche.png`](docs/qr/qr-hannibal-affiche.png)
 
 Première version (questionnaire, base de connaissances, espace d'administration) de la
 plateforme décrite dans le cahier des charges « Plateforme d'orientation des porteurs de
@@ -233,6 +233,7 @@ validées et historisées), ou partez d'un export JSON.
 
 - `.github/workflows/pages.yml` : à chaque push sur `main`, GitHub Actions vérifie les données (`check-data`), lance les tests, construit la démo statique et la publie sur **GitHub Pages** (`https://<compte>.github.io/hannibal/`).
 - Activation (une seule fois) : dans le dépôt, **Settings → Pages → Source : GitHub Actions**.
+- `demo/index.html` : copie de la démo versionnée dans le dépôt (servie par raw.githack.com). Après une modification : `npm run build:demo && cp dist/index.html demo/index.html`.
 - La démo Pages ne contient que la partie publique. L'administration nécessite le serveur Node (`npm start`) sur un hébergement (VPS, Render, Railway…).
 
 ## 5. API
