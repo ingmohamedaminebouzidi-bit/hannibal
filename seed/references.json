@@ -1,0 +1,70 @@
+[
+  {
+    "id": "secteurs_prioritaires",
+    "title": {
+      "fr": "Secteurs prioritaires",
+      "ar": "القطاعات ذات الأولوية"
+    },
+    "body": {
+      "fr": "Liste à compléter à partir du texte officiel en vigueur.\n- Exemple : industries manufacturières (à vérifier)\n- Exemple : services liés à l’industrie (à vérifier)\n- Exemple : économie verte et énergies renouvelables (à vérifier)",
+      "ar": "القائمة للاستكمال انطلاقا من النص الرسمي الجاري به العمل.\n- مثال: الصناعات المعملية (للتثبت)\n- مثال: الخدمات المرتبطة بالصناعة (للتثبت)\n- مثال: الاقتصاد الأخضر والطاقات المتجددة (للتثبت)"
+    },
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    }
+  },
+  {
+    "id": "zones_developpement_regional",
+    "title": {
+      "fr": "Zones de développement régional (Mahdia)",
+      "ar": "مناطق التنمية الجهوية (المهدية)"
+    },
+    "body": {
+      "fr": "Groupe 2 à Mahdia selon la présentation :\n- Chorbane\n- Ouled Chamekh\n- Souassi\n- Hebira\n- … liste complète à vérifier",
+      "ar": "المجموعة 2 بالمهدية حسب الوثيقة:\n- الشربان\n- أولاد الشامخ\n- السواسي\n- هبيرة\n- … القائمة الكاملة للتثبت"
+    },
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    }
+  },
+  {
+    "id": "bareme_primes_apii",
+    "title": {
+      "fr": "Barème des primes APII",
+      "ar": "جدول منح وكالة النهوض بالصناعة والتجديد"
+    },
+    "body": {
+      "fr": "Barème à saisir par l’APII.\n- Prime de valeur ajoutée : taux à vérifier\n- Prime de développement régional : taux selon le groupe de la zone, à vérifier",
+      "ar": "الجدول يدرج من قبل الوكالة.\n- منحة القيمة المضافة: النسبة للتثبت\n- منحة التنمية الجهوية: النسبة حسب مجموعة المنطقة، للتثبت"
+    },
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    }
+  },
+  {
+    "id": "bareme_primes_apia",
+    "title": {
+      "fr": "Barème des primes APIA",
+      "ar": "جدول منح وكالة النهوض بالاستثمارات الفلاحية"
+    },
+    "body": {
+      "fr": "Barème à saisir par l’APIA.\n- Primes selon la catégorie du projet : taux à vérifier\n- Crédit foncier pour les jeunes : conditions à vérifier",
+      "ar": "الجدول يدرج من قبل الوكالة.\n- المنح حسب صنف المشروع: النسب للتثبت\n- القرض العقاري للشباب: الشروط للتثبت"
+    },
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    }
+  }
+]

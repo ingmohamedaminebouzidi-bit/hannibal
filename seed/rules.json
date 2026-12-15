@@ -1,0 +1,583 @@
+[
+  {
+    "id": "apport_personnel_bts",
+    "name": {
+      "fr": "Accord BTS + apport personnel → Itimad Intilak 1",
+      "ar": "موافقة البنك + المساهمة الشخصية ← اعتماد الانطلاق 1"
+    },
+    "active": true,
+    "priority": 120,
+    "conditions": [
+      {
+        "question": "funding_agreement",
+        "operator": "any",
+        "values": [
+          "bts"
+        ]
+      },
+      {
+        "question": "needs",
+        "operator": "any",
+        "values": [
+          "personal_contribution"
+        ]
+      }
+    ],
+    "programs": [
+      "itimad_intilak_1"
+    ],
+    "explanation": {
+      "fr": "Vous avez un accord préalable de la BTS et devez financer votre apport personnel.",
+      "ar": "لديك موافقة مبدئية من البنك وتحتاج لتمويل مساهمتك الشخصية."
+    },
+    "nextStep": {
+      "fr": "Déposez votre dossier « Itimad Intilak 1 » à l’Espace Initiative.",
+      "ar": "أودع ملف «اعتماد الانطلاق 1» بفضاء المبادرة."
+    },
+    "organismId": "espace_initiative"
+  },
+  {
+    "id": "pas_idee",
+    "name": {
+      "fr": "Pas d’idée claire → MORAINE",
+      "ar": "لا توجد فكرة واضحة ← MORAINE"
+    },
+    "active": true,
+    "priority": 100,
+    "conditions": [
+      {
+        "question": "idea_clear",
+        "operator": "any",
+        "values": [
+          "no"
+        ]
+      }
+    ],
+    "programs": [
+      "moraine",
+      "centre_affaires_accompagnement"
+    ],
+    "explanation": {
+      "fr": "Vous n’avez pas encore d’idée claire : une formation courte vous aide à la trouver.",
+      "ar": "ليست لديك فكرة واضحة بعد: تكوين قصير يساعدك على إيجادها."
+    },
+    "nextStep": {
+      "fr": "Inscrivez-vous à la prochaine session MORAINE à l’Espace Initiative.",
+      "ar": "سجل في الدورة القادمة لـ MORAINE بفضاء المبادرة."
+    },
+    "organismId": "espace_initiative"
+  },
+  {
+    "id": "activite_jeune_formee",
+    "name": {
+      "fr": "Activité < 3 ans + formation suivie → bourse d’accompagnement et suivi",
+      "ar": "نشاط أقل من 3 سنوات + تكوين ← منحة المرافقة والمتابعة"
+    },
+    "active": true,
+    "priority": 90,
+    "conditions": [
+      {
+        "question": "activity",
+        "operator": "any",
+        "values": [
+          "lt3"
+        ]
+      },
+      {
+        "question": "training_done",
+        "operator": "any",
+        "values": [
+          "moraine",
+          "cefe",
+          "cree",
+          "bip",
+          "germe",
+          "other"
+        ]
+      }
+    ],
+    "programs": [
+      "bourse_accompagnement",
+      "visites_suivi"
+    ],
+    "explanation": {
+      "fr": "Votre projet a moins de 3 ans et vous avez suivi une formation.",
+      "ar": "مشروعك في النشاط منذ أقل من 3 سنوات وتابعت تكوينا."
+    },
+    "nextStep": {
+      "fr": "Demandez la bourse d’accompagnement et les visites de suivi à l’Espace Initiative.",
+      "ar": "اطلب منحة المرافقة وزيارات المتابعة من فضاء المبادرة."
+    },
+    "organismId": "espace_initiative"
+  },
+  {
+    "id": "bip",
+    "name": {
+      "fr": "Idée sans emploi salarié ni CEFE/CREE → BIP",
+      "ar": "فكرة دون تشغيل بأجر ولا CEFE/CREE ← BIP"
+    },
+    "active": true,
+    "priority": 85,
+    "conditions": [
+      {
+        "question": "idea_clear",
+        "operator": "any",
+        "values": [
+          "yes"
+        ]
+      },
+      {
+        "question": "activity",
+        "operator": "any",
+        "values": [
+          "not_started"
+        ]
+      },
+      {
+        "question": "salaried_program",
+        "operator": "any",
+        "values": [
+          "no"
+        ]
+      },
+      {
+        "question": "training_done",
+        "operator": "none",
+        "values": [
+          "cefe",
+          "cree"
+        ]
+      },
+      {
+        "question": "funding_agreement",
+        "operator": "none",
+        "values": [
+          "bts",
+          "other"
+        ]
+      }
+    ],
+    "programs": [
+      "bip"
+    ],
+    "explanation": {
+      "fr": "Vous avez une idée et n’avez pas encore suivi CEFE ni CREE : le BIP vous aide à construire un plan d’action.",
+      "ar": "لديك فكرة ولم تتابع CEFE أو CREE: يساعدك BIP على بناء مخطط عمل."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "espace_initiative"
+  },
+  {
+    "id": "idee_claire_formation",
+    "name": {
+      "fr": "Idée claire → CREE ou SPE",
+      "ar": "فكرة واضحة ← CREE أو SPE"
+    },
+    "active": true,
+    "priority": 80,
+    "conditions": [
+      {
+        "question": "idea_clear",
+        "operator": "any",
+        "values": [
+          "yes"
+        ]
+      },
+      {
+        "question": "activity",
+        "operator": "any",
+        "values": [
+          "not_started"
+        ]
+      },
+      {
+        "question": "training_done",
+        "operator": "none",
+        "values": [
+          "cree"
+        ]
+      },
+      {
+        "question": "funding_agreement",
+        "operator": "none",
+        "values": [
+          "bts",
+          "other"
+        ]
+      }
+    ],
+    "programs": [
+      "cree",
+      "spe"
+    ],
+    "explanation": {
+      "fr": "Votre idée est claire : préparez votre plan d’affaires ou faites un stage dans le métier.",
+      "ar": "فكرتك واضحة: أعد مخطط أعمالك أو قم بتربص في الاختصاص."
+    },
+    "nextStep": {
+      "fr": "Contactez l’Espace Initiative pour vous inscrire à CREE ou au stage SPE.",
+      "ar": "اتصل بفضاء المبادرة للتسجيل في CREE أو في التربص SPE."
+    },
+    "organismId": "espace_initiative"
+  },
+  {
+    "id": "agricole",
+    "name": {
+      "fr": "Projet agricole → APIA",
+      "ar": "مشروع فلاحي ← APIA"
+    },
+    "active": true,
+    "priority": 75,
+    "conditions": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "agriculture_peche"
+        ]
+      }
+    ],
+    "programs": [
+      "apia_declaration",
+      "apia_primes",
+      "apia_credit_foncier"
+    ],
+    "explanation": {
+      "fr": "Votre projet est agricole ou de pêche.",
+      "ar": "مشروعك فلاحي أو في الصيد البحري."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "apia"
+  },
+  {
+    "id": "artisanat",
+    "name": {
+      "fr": "Artisanat → ONA",
+      "ar": "الصناعات التقليدية ← الديوان"
+    },
+    "active": true,
+    "priority": 75,
+    "conditions": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "artisanat"
+        ]
+      }
+    ],
+    "programs": [
+      "ona_accompagnement"
+    ],
+    "explanation": {
+      "fr": "Votre projet relève de l’artisanat.",
+      "ar": "مشروعك في الصناعات التقليدية."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "ona"
+  },
+  {
+    "id": "accord_prealable",
+    "name": {
+      "fr": "Accord préalable → GERME et formation technique",
+      "ar": "موافقة مبدئية ← GERME والتكوين التقني"
+    },
+    "active": true,
+    "priority": 70,
+    "conditions": [
+      {
+        "question": "funding_agreement",
+        "operator": "any",
+        "values": [
+          "bts",
+          "other"
+        ]
+      }
+    ],
+    "programs": [
+      "germe",
+      "formation_technique"
+    ],
+    "explanation": {
+      "fr": "Vous avez un accord préalable de financement : préparez-vous à gérer votre entreprise.",
+      "ar": "لديك موافقة مبدئية للتمويل: استعد للتصرف في مؤسستك."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "espace_initiative"
+  },
+  {
+    "id": "activite_moins_3_ans",
+    "name": {
+      "fr": "Activité < 3 ans → GERME et formation technique",
+      "ar": "نشاط أقل من 3 سنوات ← GERME والتكوين التقني"
+    },
+    "active": true,
+    "priority": 70,
+    "conditions": [
+      {
+        "question": "activity",
+        "operator": "any",
+        "values": [
+          "lt3"
+        ]
+      }
+    ],
+    "programs": [
+      "germe",
+      "formation_technique"
+    ],
+    "explanation": {
+      "fr": "Votre projet a moins de 3 ans.",
+      "ar": "مشروعك في النشاط منذ أقل من 3 سنوات."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "espace_initiative"
+  },
+  {
+    "id": "startup",
+    "name": {
+      "fr": "Startup → pépinière",
+      "ar": "مؤسسة ناشئة ← المحضنة"
+    },
+    "active": true,
+    "priority": 65,
+    "conditions": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "startup"
+        ]
+      }
+    ],
+    "programs": [
+      "pepiniere_hebergement",
+      "apii_declaration"
+    ],
+    "explanation": {
+      "fr": "Votre projet est une startup : la pépinière offre espace et accompagnement.",
+      "ar": "مشروعك مؤسسة ناشئة: توفر المحضنة الفضاء والمرافقة."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "pepiniere"
+  },
+  {
+    "id": "besoin_espace",
+    "name": {
+      "fr": "Besoin d’un local → pépinière",
+      "ar": "حاجة لمحل ← المحضنة"
+    },
+    "active": true,
+    "priority": 65,
+    "conditions": [
+      {
+        "question": "needs",
+        "operator": "any",
+        "values": [
+          "space"
+        ]
+      }
+    ],
+    "programs": [
+      "pepiniere_hebergement"
+    ],
+    "explanation": {
+      "fr": "Vous cherchez un bureau ou un atelier.",
+      "ar": "تبحث عن مكتب أو ورشة."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "pepiniere"
+  },
+  {
+    "id": "besoin_accompagnement",
+    "name": {
+      "fr": "Besoin d’accompagnement → Centre d’affaires",
+      "ar": "حاجة للمرافقة ← مركز الأعمال"
+    },
+    "active": true,
+    "priority": 60,
+    "conditions": [
+      {
+        "question": "needs",
+        "operator": "any",
+        "values": [
+          "accompaniment",
+          "legal"
+        ]
+      }
+    ],
+    "programs": [
+      "centre_affaires_accompagnement"
+    ],
+    "explanation": {
+      "fr": "Vous avez besoin d’un accompagnement personnalisé, d’un plan de financement ou d’aide pour la forme juridique.",
+      "ar": "تحتاج مرافقة شخصية أو مخطط تمويل أو مساعدة على اختيار الشكل القانوني."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "centre_affaires"
+  },
+  {
+    "id": "industrie_services",
+    "name": {
+      "fr": "Industrie ou services → APII",
+      "ar": "صناعة أو خدمات ← APII"
+    },
+    "active": true,
+    "priority": 55,
+    "conditions": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "industrie",
+          "services"
+        ]
+      },
+      {
+        "question": "activity",
+        "operator": "none",
+        "values": [
+          "gt3"
+        ]
+      }
+    ],
+    "programs": [
+      "apii_declaration",
+      "apii_prime_dev_regional",
+      "apii_prime_va"
+    ],
+    "explanation": {
+      "fr": "Projet industriel ou de services : vérifiez s’il est dans un secteur prioritaire ou une zone de développement régional.",
+      "ar": "مشروع صناعي أو خدماتي: تثبت إن كان في قطاع ذي أولوية أو منطقة تنمية جهوية."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "apii"
+  },
+  {
+    "id": "forme_juridique",
+    "name": {
+      "fr": "Étape 6 ou besoin juridique → guichet unique",
+      "ar": "المرحلة 6 أو حاجة قانونية ← الشباك الموحد"
+    },
+    "active": true,
+    "priority": 50,
+    "conditions": [
+      {
+        "question": "step",
+        "operator": "any",
+        "values": [
+          "6"
+        ]
+      }
+    ],
+    "programs": [
+      "guichet_unique_creation",
+      "centre_affaires_accompagnement"
+    ],
+    "explanation": {
+      "fr": "Vous en êtes à l’immatriculation de votre entreprise.",
+      "ar": "أنت في مرحلة تسجيل مؤسستك."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "guichet_unique"
+  },
+  {
+    "id": "tre",
+    "name": {
+      "fr": "Tunisien résidant à l’étranger",
+      "ar": "تونسي مقيم بالخارج"
+    },
+    "active": true,
+    "priority": 45,
+    "conditions": [
+      {
+        "question": "situation",
+        "operator": "any",
+        "values": [
+          "tre"
+        ]
+      }
+    ],
+    "programs": [
+      "tre_importation"
+    ],
+    "explanation": {
+      "fr": "Des conditions particulières existent pour les Tunisiens résidant à l’étranger.",
+      "ar": "توجد شروط خاصة بالتونسيين المقيمين بالخارج."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  {
+    "id": "besoin_financement",
+    "name": {
+      "fr": "Besoin de financement sans accord → BTS et CREE",
+      "ar": "حاجة للتمويل دون موافقة ← البنك وCREE"
+    },
+    "active": true,
+    "priority": 40,
+    "conditions": [
+      {
+        "question": "needs",
+        "operator": "any",
+        "values": [
+          "funding"
+        ]
+      },
+      {
+        "question": "funding_agreement",
+        "operator": "none",
+        "values": [
+          "bts",
+          "other"
+        ]
+      }
+    ],
+    "programs": [
+      "cree",
+      "bts_financement",
+      "bfpme_financement"
+    ],
+    "explanation": {
+      "fr": "Pour obtenir un financement, il faut un plan d’affaires solide à présenter au financeur.",
+      "ar": "للحصول على تمويل، يجب تقديم مخطط أعمال متين للممول."
+    },
+    "nextStep": {
+      "fr": "",
+      "ar": ""
+    },
+    "organismId": "bts"
+  }
+]

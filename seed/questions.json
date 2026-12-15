@@ -1,0 +1,168 @@
+[
+  {
+    "id": "idea_clear",
+    "order": 10,
+    "label": { "fr": "Avez-vous une idée de projet claire ?", "ar": "هل لديك فكرة مشروع واضحة؟" },
+    "help": { "fr": "Vous savez ce que vous voulez produire ou vendre, et à qui.", "ar": "تعرف ماذا تريد أن تنتج أو تبيع ولمن." },
+    "type": "single",
+    "options": [
+      { "value": "yes", "label": { "fr": "Oui", "ar": "نعم" } },
+      { "value": "no", "label": { "fr": "Non, pas encore", "ar": "لا، ليس بعد" } }
+    ],
+    "showIf": [],
+    "active": true
+  },
+  {
+    "id": "activity",
+    "order": 20,
+    "label": { "fr": "Votre projet est-il déjà en activité ?", "ar": "هل انطلق مشروعك في النشاط؟" },
+    "help": { "fr": "", "ar": "" },
+    "type": "single",
+    "options": [
+      { "value": "not_started", "label": { "fr": "Pas encore démarré", "ar": "لم ينطلق بعد" } },
+      { "value": "lt3", "label": { "fr": "En activité depuis moins de 3 ans", "ar": "في النشاط منذ أقل من 3 سنوات" } },
+      { "value": "gt3", "label": { "fr": "En activité depuis 3 ans ou plus", "ar": "في النشاط منذ 3 سنوات أو أكثر" } }
+    ],
+    "showIf": [{ "question": "idea_clear", "operator": "any", "values": ["yes"] }],
+    "active": true
+  },
+  {
+    "id": "step",
+    "order": 30,
+    "label": { "fr": "À quelle étape êtes-vous ?", "ar": "في أي مرحلة أنت الآن؟" },
+    "help": { "fr": "Choisissez l’étape que vous devez faire maintenant.", "ar": "اختر المرحلة التي يجب أن تقوم بها الآن." },
+    "type": "single",
+    "options": [
+      { "value": "1", "label": { "fr": "1. Idée et formulation du projet", "ar": "1. الفكرة وصياغة المشروع" } },
+      { "value": "2", "label": { "fr": "2. Plan d’affaires (étude de faisabilité)", "ar": "2. مخطط الأعمال (دراسة الجدوى)" } },
+      { "value": "3", "label": { "fr": "3. Financement", "ar": "3. الهيكلة المالية (التمويل)" } },
+      { "value": "4", "label": { "fr": "4. Déclaration d’investissement", "ar": "4. التصريح بالاستثمار" } },
+      { "value": "5", "label": { "fr": "5. Avantages et incitations", "ar": "5. الامتيازات والحوافز" } },
+      { "value": "6", "label": { "fr": "6. Forme juridique", "ar": "6. الشكل القانوني" } },
+      { "value": "7", "label": { "fr": "7. Démarrage de l’activité", "ar": "7. انطلاق النشاط" } }
+    ],
+    "showIf": [{ "question": "idea_clear", "operator": "any", "values": ["yes"] }],
+    "active": true
+  },
+  {
+    "id": "funding_agreement",
+    "order": 40,
+    "label": { "fr": "Avez-vous un accord préalable de financement ?", "ar": "هل تحصلت على موافقة مبدئية للتمويل؟" },
+    "help": { "fr": "Par exemple de la BTS.", "ar": "مثلا من البنك التونسي للتضامن." },
+    "type": "single",
+    "options": [
+      { "value": "bts", "label": { "fr": "Oui, de la BTS", "ar": "نعم، من البنك التونسي للتضامن" } },
+      { "value": "other", "label": { "fr": "Oui, d’une autre banque ou d’un autre organisme", "ar": "نعم، من بنك أو هيكل آخر" } },
+      { "value": "no", "label": { "fr": "Non", "ar": "لا" } }
+    ],
+    "showIf": [{ "question": "idea_clear", "operator": "any", "values": ["yes"] }],
+    "active": true
+  },
+  {
+    "id": "training_done",
+    "order": 50,
+    "label": { "fr": "Avez-vous déjà suivi une de ces formations ?", "ar": "هل سبق أن تابعت أحد هذه التكوينات؟" },
+    "help": { "fr": "À l’Espace Initiative ou dans un bureau de l’emploi. Plusieurs choix possibles.", "ar": "في فضاء المبادرة أو في مكتب التشغيل. يمكن اختيار أكثر من إجابة." },
+    "type": "multiple",
+    "options": [
+      { "value": "moraine", "label": { "fr": "MORAINE", "ar": "MORAINE" } },
+      { "value": "cefe", "label": { "fr": "CEFE", "ar": "CEFE" } },
+      { "value": "cree", "label": { "fr": "CREE « Crée ton projet »", "ar": "CREE «أبعث مشروعك»" } },
+      { "value": "bip", "label": { "fr": "BIP", "ar": "BIP" } },
+      { "value": "germe", "label": { "fr": "GERME", "ar": "GERME" } },
+      { "value": "other", "label": { "fr": "Une autre formation à la création d’entreprise", "ar": "تكوين آخر في بعث المؤسسات" } },
+      { "value": "none", "label": { "fr": "Aucune", "ar": "لا شيء" }, "exclusive": true }
+    ],
+    "showIf": [],
+    "active": true
+  },
+  {
+    "id": "salaried_program",
+    "order": 60,
+    "label": { "fr": "Êtes-vous actuellement dans un dispositif d’emploi salarié ?", "ar": "هل أنت حاليا منتفع ببرنامج تشغيل بأجر؟" },
+    "help": { "fr": "Stage, contrat aidé ou autre programme d’emploi.", "ar": "تربص، عقد مدعوم أو برنامج تشغيل آخر." },
+    "type": "single",
+    "options": [
+      { "value": "yes", "label": { "fr": "Oui", "ar": "نعم" } },
+      { "value": "no", "label": { "fr": "Non", "ar": "لا" } }
+    ],
+    "showIf": [{ "question": "activity", "operator": "any", "values": ["not_started"] }],
+    "active": true
+  },
+  {
+    "id": "sector",
+    "order": 70,
+    "label": { "fr": "Quel est le secteur de votre projet ?", "ar": "ما هو قطاع مشروعك؟" },
+    "help": { "fr": "", "ar": "" },
+    "type": "single",
+    "options": [
+      { "value": "agriculture_peche", "label": { "fr": "Agriculture et pêche", "ar": "الفلاحة والصيد البحري" } },
+      { "value": "artisanat", "label": { "fr": "Artisanat", "ar": "الصناعات التقليدية" } },
+      { "value": "industrie", "label": { "fr": "Industrie", "ar": "الصناعة" } },
+      { "value": "services", "label": { "fr": "Services", "ar": "الخدمات" } },
+      { "value": "tourisme", "label": { "fr": "Tourisme", "ar": "السياحة" } },
+      { "value": "startup", "label": { "fr": "Startup ou projet innovant", "ar": "مؤسسة ناشئة أو مشروع مجدد" } },
+      { "value": "commerce", "label": { "fr": "Commerce (achat-revente)", "ar": "التجارة (شراء وإعادة بيع)" } },
+      { "value": "transport", "label": { "fr": "Transport (louage, taxi)", "ar": "النقل (لواج، تاكسي)" } },
+      { "value": "autre", "label": { "fr": "Autre secteur", "ar": "قطاع آخر" } }
+    ],
+    "showIf": [],
+    "active": true
+  },
+  {
+    "id": "delegation",
+    "order": 80,
+    "label": { "fr": "Dans quelle délégation se trouve votre projet ?", "ar": "في أي معتمدية يقع مشروعك؟" },
+    "help": { "fr": "Certaines délégations donnent droit à des primes de développement régional.", "ar": "بعض المعتمديات تخول الانتفاع بمنح التنمية الجهوية." },
+    "type": "select",
+    "options": [
+      { "value": "mahdia", "label": { "fr": "Mahdia", "ar": "المهدية" } },
+      { "value": "boumerdes", "label": { "fr": "Boumerdes", "ar": "بومرداس" } },
+      { "value": "chorbane", "label": { "fr": "Chorbane", "ar": "الشربان" } },
+      { "value": "el_jem", "label": { "fr": "El Jem", "ar": "الجم" } },
+      { "value": "essouassi", "label": { "fr": "Souassi", "ar": "السواسي" } },
+      { "value": "hebira", "label": { "fr": "Hebira", "ar": "هبيرة" } },
+      { "value": "ksour_essaf", "label": { "fr": "Ksour Essaf", "ar": "قصور الساف" } },
+      { "value": "la_chebba", "label": { "fr": "La Chebba", "ar": "الشابة" } },
+      { "value": "melloulech", "label": { "fr": "Melloulèche", "ar": "ملولش" } },
+      { "value": "ouled_chamekh", "label": { "fr": "Ouled Chamekh", "ar": "أولاد الشامخ" } },
+      { "value": "sidi_alouane", "label": { "fr": "Sidi Alouane", "ar": "سيدي علوان" } }
+    ],
+    "showIf": [],
+    "active": true
+  },
+  {
+    "id": "situation",
+    "order": 90,
+    "label": { "fr": "Votre situation", "ar": "وضعيتك" },
+    "help": { "fr": "Plusieurs choix possibles.", "ar": "يمكن اختيار أكثر من إجابة." },
+    "type": "multiple",
+    "options": [
+      { "value": "diplome_sup", "label": { "fr": "Diplômé(e) du supérieur", "ar": "حامل(ة) شهادة تعليم عال" } },
+      { "value": "diplome_fp", "label": { "fr": "Diplômé(e) d’un centre de formation professionnelle", "ar": "حامل(ة) شهادة من مركز تكوين مهني" } },
+      { "value": "chomeur_ld", "label": { "fr": "Au chômage depuis longtemps", "ar": "عاطل(ة) عن العمل لمدة طويلة" } },
+      { "value": "tre", "label": { "fr": "Tunisien(ne) résidant à l’étranger", "ar": "تونسي(ة) مقيم(ة) بالخارج" } },
+      { "value": "autre", "label": { "fr": "Aucune de ces situations", "ar": "لا شيء مما سبق" }, "exclusive": true }
+    ],
+    "showIf": [],
+    "active": true
+  },
+  {
+    "id": "needs",
+    "order": 100,
+    "label": { "fr": "De quoi avez-vous besoin maintenant ?", "ar": "ماذا تحتاج الآن؟" },
+    "help": { "fr": "Plusieurs choix possibles.", "ar": "يمكن اختيار أكثر من إجابة." },
+    "type": "multiple",
+    "options": [
+      { "value": "training", "label": { "fr": "Me former", "ar": "التكوين" } },
+      { "value": "funding", "label": { "fr": "Trouver un financement", "ar": "إيجاد تمويل" } },
+      { "value": "personal_contribution", "label": { "fr": "Financer mon apport personnel", "ar": "تمويل المساهمة الشخصية" } },
+      { "value": "accompaniment", "label": { "fr": "Un accompagnement personnalisé ou un plan de financement", "ar": "مرافقة شخصية أو مخطط تمويل" } },
+      { "value": "legal", "label": { "fr": "Choisir la forme juridique et immatriculer", "ar": "اختيار الشكل القانوني والتسجيل" } },
+      { "value": "space", "label": { "fr": "Un local, un bureau ou un atelier", "ar": "محل أو مكتب أو ورشة" } },
+      { "value": "incentives", "label": { "fr": "Connaître les avantages et les primes", "ar": "معرفة الامتيازات والمنح" } }
+    ],
+    "showIf": [],
+    "active": true
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "minPrograms": 2,
+  "maxPrograms": 3,
+  "fallbackPrograms": [
+    "centre_affaires_accompagnement",
+    "cree"
+  ],
+  "fallbackOrganismId": "espace_initiative",
+  "audiences": [
+    {
+      "value": "sans_idee",
+      "label": {
+        "fr": "Sans idée claire",
+        "ar": "دون فكرة واضحة"
+      }
+    },
+    {
+      "value": "idee_claire",
+      "label": {
+        "fr": "Idée claire",
+        "ar": "فكرة واضحة"
+      }
+    },
+    {
+      "value": "accord_prealable",
+      "label": {
+        "fr": "Accord préalable de financement",
+        "ar": "موافقة مبدئية للتمويل"
+      }
+    },
+    {
+      "value": "activite_moins_3_ans",
+      "label": {
+        "fr": "Activité de moins de 3 ans",
+        "ar": "نشاط أقل من 3 سنوات"
+      }
+    },
+    {
+      "value": "diplomes",
+      "label": {
+        "fr": "Diplômés",
+        "ar": "حاملو الشهادات"
+      }
+    },
+    {
+      "value": "tre",
+      "label": {
+        "fr": "Tunisiens résidant à l’étranger",
+        "ar": "التونسيون المقيمون بالخارج"
+      }
+    }
+  ],
+  "disclaimer": {
+    "fr": "Orientation indicative. Les montants, durées et conditions sont donnés à titre d’exemple : confirmez-les toujours auprès de l’organisme. Cette plateforme ne reçoit ni ne traite aucun dossier.",
+    "ar": "توجيه أولي. المبالغ والمدد والشروط مقدمة على سبيل المثال: تثبت منها دائما لدى الهيكل المعني. هذه المنصة لا تتلقى ولا تعالج أي ملف."
+  },
+  "defaultReviewDays": 180
+}

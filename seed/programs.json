@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "moraine",
+    "name": {
+      "fr": "MORAINE – formation pour trouver son idée",
+      "ar": "MORAINE – تكوين لإيجاد فكرة مشروع"
+    },
+    "organismId": "espace_initiative",
+    "steps": [
+      "1"
+    ],
+    "summary": {
+      "fr": "Formation courte pour les personnes qui veulent entreprendre mais n’ont pas encore d’idée claire.",
+      "ar": "تكوين قصير لمن يريد بعث مشروع وليست لديه فكرة واضحة بعد."
+    },
+    "audienceText": {
+      "fr": "Personnes sans idée de projet claire.",
+      "ar": "الأشخاص الذين ليست لديهم فكرة مشروع واضحة."
+    },
+    "audiences": [
+      "sans_idee"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "3 jours",
+      "ar": "3 أيام"
+    },
+    "amount": {
+      "fr": "À vérifier",
+      "ar": "للتثبت"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "S’inscrire auprès de l’Espace Initiative.",
+      "ar": "التسجيل لدى فضاء المبادرة."
+    },
+    "eligibility": [
+      {
+        "question": "idea_clear",
+        "operator": "any",
+        "values": [
+          "no"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "bip",
+    "name": {
+      "fr": "BIP – bâtir son plan d’action",
+      "ar": "BIP – بناء مخطط عمل"
+    },
+    "organismId": "espace_initiative",
+    "steps": [
+      "1"
+    ],
+    "summary": {
+      "fr": "Formation en groupe de 15 à 20 personnes pour transformer une idée en plan d’action.",
+      "ar": "تكوين في مجموعات من 15 إلى 20 شخصا لتحويل الفكرة إلى مخطط عمل."
+    },
+    "audienceText": {
+      "fr": "Personnes ayant une idée de projet, hors dispositif d’emploi salarié, sans activité démarrée, n’ayant suivi ni CEFE ni CREE.",
+      "ar": "أشخاص لديهم فكرة مشروع، غير منتفعين ببرنامج تشغيل بأجر، لم ينطلقوا في النشاط، ولم يتابعوا CEFE أو CREE."
+    },
+    "audiences": [
+      "idee_claire"
+    ],
+    "sectors": [],
+    "conditions": [
+      {
+        "fr": "Avoir une idée de projet",
+        "ar": "امتلاك فكرة مشروع"
+      },
+      {
+        "fr": "Ne pas être dans un dispositif d’emploi salarié",
+        "ar": "عدم الانتفاع ببرنامج تشغيل بأجر"
+      },
+      {
+        "fr": "Ne pas avoir démarré d’activité",
+        "ar": "عدم الانطلاق في النشاط"
+      },
+      {
+        "fr": "Ne pas avoir suivi CEFE ni CREE",
+        "ar": "عدم متابعة CEFE أو CREE"
+      }
+    ],
+    "duration": {
+      "fr": "5 jours",
+      "ar": "5 أيام"
+    },
+    "amount": {
+      "fr": "À vérifier",
+      "ar": "للتثبت"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "idea_clear",
+        "operator": "any",
+        "values": [
+          "yes"
+        ]
+      },
+      {
+        "question": "salaried_program",
+        "operator": "any",
+        "values": [
+          "no"
+        ]
+      },
+      {
+        "question": "activity",
+        "operator": "any",
+        "values": [
+          "not_started"
+        ]
+      },
+      {
+        "question": "training_done",
+        "operator": "none",
+        "values": [
+          "cefe",
+          "cree"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "spe",
+    "name": {
+      "fr": "SPE – stage pratique en milieu professionnel",
+      "ar": "SPE – تربص تطبيقي في الوسط المهني"
+    },
+    "organismId": "espace_initiative",
+    "steps": [
+      "1",
+      "2"
+    ],
+    "summary": {
+      "fr": "Stage dans une entreprise du même métier pour apprendre en pratique avant de lancer son projet.",
+      "ar": "تربص في مؤسسة من نفس الاختصاص للتعلم الميداني قبل بعث المشروع."
+    },
+    "audienceText": {
+      "fr": "Porteurs ayant une idée claire.",
+      "ar": "الباعثون الذين لديهم فكرة واضحة."
+    },
+    "audiences": [
+      "idee_claire"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "3 mois renouvelables",
+      "ar": "3 أشهر قابلة للتجديد"
+    },
+    "amount": {
+      "fr": "Bourse de 200 DT par mois (à vérifier)",
+      "ar": "منحة بـ 200 دينار شهريا (للتثبت)"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "idea_clear",
+        "operator": "any",
+        "values": [
+          "yes"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "cree",
+    "name": {
+      "fr": "CREE – « Crée ton projet »",
+      "ar": "CREE – «أبعث مشروعك»"
+    },
+    "organismId": "espace_initiative",
+    "steps": [
+      "2"
+    ],
+    "summary": {
+      "fr": "Formation qui prépare le plan d’affaires à défendre devant les financeurs.",
+      "ar": "تكوين لإعداد مخطط الأعمال الذي سيقدم للممولين."
+    },
+    "audienceText": {
+      "fr": "Porteurs ayant une idée claire.",
+      "ar": "الباعثون الذين لديهم فكرة واضحة."
+    },
+    "audiences": [
+      "idee_claire"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "14 jours",
+      "ar": "14 يوما"
+    },
+    "amount": {
+      "fr": "Bourse forfaitaire de 200 DT (à vérifier)",
+      "ar": "منحة جملية بـ 200 دينار (للتثبت)"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "idea_clear",
+        "operator": "any",
+        "values": [
+          "yes"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "germe",
+    "name": {
+      "fr": "GERME – gérer mieux son entreprise",
+      "ar": "GERME – حسن التصرف في المؤسسة"
+    },
+    "organismId": "espace_initiative",
+    "steps": [
+      "7"
+    ],
+    "summary": {
+      "fr": "Formation à la gestion pour les porteurs qui vont démarrer ou viennent de démarrer.",
+      "ar": "تكوين في التصرف للباعثين في بداية النشاط."
+    },
+    "audienceText": {
+      "fr": "Porteurs ayant un accord préalable de financement, ou en activité depuis moins de 3 ans.",
+      "ar": "الباعثون المتحصلون على موافقة مبدئية للتمويل أو في النشاط منذ أقل من 3 سنوات."
+    },
+    "audiences": [
+      "accord_prealable",
+      "activite_moins_3_ans"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "Bourse de 100 DT (à vérifier)",
+      "ar": "منحة بـ 100 دينار (للتثبت)"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "formation_technique",
+    "name": {
+      "fr": "Formation technique",
+      "ar": "التكوين التقني"
+    },
+    "organismId": "espace_initiative",
+    "steps": [
+      "7"
+    ],
+    "summary": {
+      "fr": "Formation dans le métier du projet pour compléter ses compétences techniques.",
+      "ar": "تكوين في اختصاص المشروع لاستكمال الكفاءات التقنية."
+    },
+    "audienceText": {
+      "fr": "Porteurs ayant un accord préalable de financement, ou en activité depuis moins de 3 ans.",
+      "ar": "الباعثون المتحصلون على موافقة مبدئية للتمويل أو في النشاط منذ أقل من 3 سنوات."
+    },
+    "audiences": [
+      "accord_prealable",
+      "activite_moins_3_ans"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "Jusqu’à 4 mois",
+      "ar": "إلى غاية 4 أشهر"
+    },
+    "amount": {
+      "fr": "200 DT par mois (à vérifier)",
+      "ar": "200 دينار شهريا (للتثبت)"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "bourse_accompagnement",
+    "name": {
+      "fr": "Bourse d’accompagnement",
+      "ar": "منحة المرافقة"
+    },
+    "organismId": "espace_initiative",
+    "steps": [
+      "7"
+    ],
+    "summary": {
+      "fr": "Bourse mensuelle pendant la première année d’activité.",
+      "ar": "منحة شهرية خلال السنة الأولى من النشاط."
+    },
+    "audienceText": {
+      "fr": "Projets en activité depuis moins de 3 ans dont le porteur a suivi une formation à l’Espace Initiative ou au bureau de l’emploi.",
+      "ar": "مشاريع في النشاط منذ أقل من 3 سنوات تابع باعثها تكوينا في فضاء المبادرة أو مكتب التشغيل."
+    },
+    "audiences": [
+      "activite_moins_3_ans"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "12 mois",
+      "ar": "12 شهرا"
+    },
+    "amount": {
+      "fr": "200 DT par mois (à vérifier)",
+      "ar": "200 دينار شهريا (للتثبت)"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "activity",
+        "operator": "any",
+        "values": [
+          "lt3"
+        ]
+      },
+      {
+        "question": "training_done",
+        "operator": "any",
+        "values": [
+          "moraine",
+          "cefe",
+          "cree",
+          "bip",
+          "germe",
+          "other"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "visites_suivi",
+    "name": {
+      "fr": "Visites de suivi",
+      "ar": "زيارات المتابعة"
+    },
+    "organismId": "espace_initiative",
+    "steps": [
+      "7"
+    ],
+    "summary": {
+      "fr": "Un conseiller vient voir votre projet régulièrement pour vous aider à surmonter les difficultés.",
+      "ar": "يزور مستشار مشروعك بانتظام لمساعدتك على تجاوز الصعوبات."
+    },
+    "audienceText": {
+      "fr": "Projets en activité depuis moins de 3 ans dont le porteur a suivi une formation.",
+      "ar": "مشاريع في النشاط منذ أقل من 3 سنوات تابع باعثها تكوينا."
+    },
+    "audiences": [
+      "activite_moins_3_ans"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "Au moins une visite par mois pendant 3 ans",
+      "ar": "زيارة على الأقل شهريا لمدة 3 سنوات"
+    },
+    "amount": {
+      "fr": "Gratuit (à vérifier)",
+      "ar": "مجاني (للتثبت)"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "activity",
+        "operator": "any",
+        "values": [
+          "lt3"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "itimad_intilak_1",
+    "name": {
+      "fr": "« Itimad Intilak 1 » – financement de l’apport personnel",
+      "ar": "«اعتماد الانطلاق 1» – تمويل المساهمة الشخصية"
+    },
+    "organismId": "bts",
+    "steps": [
+      "3"
+    ],
+    "summary": {
+      "fr": "Prêt remboursable sans intérêt pour financer l’apport personnel, géré par la BTS. Le dossier est déposé à l’Espace Initiative et étudié par un comité régional.",
+      "ar": "قرض دون فائدة قابل للإرجاع لتمويل المساهمة الشخصية، يتصرف فيه البنك التونسي للتضامن. يودع الملف بفضاء المبادرة وتدرسه لجنة جهوية."
+    },
+    "audienceText": {
+      "fr": "Porteurs ayant un accord préalable de la BTS et besoin de financer leur apport personnel.",
+      "ar": "الباعثون المتحصلون على موافقة مبدئية من البنك التونسي للتضامن ويحتاجون لتمويل مساهمتهم الشخصية."
+    },
+    "audiences": [
+      "accord_prealable"
+    ],
+    "sectors": [
+      "agriculture_peche",
+      "artisanat",
+      "services"
+    ],
+    "conditions": [
+      {
+        "fr": "Accord préalable de financement de la BTS",
+        "ar": "موافقة مبدئية للتمويل من البنك التونسي للتضامن"
+      },
+      {
+        "fr": "Secteurs acceptés : agriculture et pêche, artisanat, petits services",
+        "ar": "القطاعات المقبولة: الفلاحة والصيد البحري، الصناعات التقليدية، الخدمات الصغرى"
+      },
+      {
+        "fr": "Exclus : commerce d’achat-revente, transport (louage, taxi)",
+        "ar": "مستثنى: التجارة (شراء وإعادة بيع)، النقل (لواج، تاكسي)"
+      },
+      {
+        "fr": "Non cumulable avec un autre mécanisme d’apport personnel, sauf FONAPRAM",
+        "ar": "لا يجمع مع آلية أخرى للمساهمة الشخصية باستثناء FONAPRAM"
+      }
+    ],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "Prêt sans intérêt – montant à vérifier",
+      "ar": "قرض دون فائدة – المبلغ للتثبت"
+    },
+    "documents": [
+      {
+        "fr": "Demande selon le modèle",
+        "ar": "مطلب حسب الأنموذج"
+      },
+      {
+        "fr": "Avis d’accord préalable de financement",
+        "ar": "إشعار بالموافقة المبدئية للتمويل"
+      },
+      {
+        "fr": "Copie de la carte d’identité nationale (CIN)",
+        "ar": "نسخة من بطاقة التعريف الوطنية"
+      },
+      {
+        "fr": "Inscription au registre national des entreprises (si nécessaire)",
+        "ar": "التسجيل بالسجل الوطني للمؤسسات (عند الاقتضاء)"
+      }
+    ],
+    "howTo": {
+      "fr": "Déposer le dossier à l’Espace Initiative. Il est étudié par un comité régional.",
+      "ar": "إيداع الملف بفضاء المبادرة. تدرسه لجنة جهوية."
+    },
+    "eligibility": [
+      {
+        "question": "funding_agreement",
+        "operator": "any",
+        "values": [
+          "bts"
+        ]
+      },
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "agriculture_peche",
+          "artisanat",
+          "services"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "bts_financement",
+    "name": {
+      "fr": "Crédit pour petits projets (BTS)",
+      "ar": "قرض للمشاريع الصغرى (البنك التونسي للتضامن)"
+    },
+    "organismId": "bts",
+    "steps": [
+      "3"
+    ],
+    "summary": {
+      "fr": "Financement des petits projets. Conditions, plafonds et taux à vérifier auprès de la BTS.",
+      "ar": "تمويل المشاريع الصغرى. الشروط والسقف والنسب للتثبت لدى البنك."
+    },
+    "audienceText": {
+      "fr": "Porteurs de petits projets ayant un plan d’affaires.",
+      "ar": "باعثو المشاريع الصغرى الذين لديهم مخطط أعمال."
+    },
+    "audiences": [
+      "idee_claire",
+      "diplomes"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "Présenter son plan d’affaires à l’agence BTS.",
+      "ar": "تقديم مخطط الأعمال لفرع البنك."
+    },
+    "eligibility": [],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "fonapram",
+    "name": {
+      "fr": "FONAPRAM",
+      "ar": "FONAPRAM"
+    },
+    "organismId": "bts",
+    "steps": [
+      "3"
+    ],
+    "summary": {
+      "fr": "Fonds cité dans la présentation comme cumulable avec « Itimad Intilak 1 ». Contenu à récupérer auprès de la BTS.",
+      "ar": "صندوق مذكور كقابل للجمع مع «اعتماد الانطلاق 1». المحتوى للاستكمال لدى البنك."
+    },
+    "audienceText": {
+      "fr": "À vérifier",
+      "ar": "للتثبت"
+    },
+    "audiences": [
+      "idee_claire"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "bfpme_financement",
+    "name": {
+      "fr": "Financement des PME (BFPME)",
+      "ar": "تمويل المؤسسات الصغرى والمتوسطة"
+    },
+    "organismId": "bfpme",
+    "steps": [
+      "3"
+    ],
+    "summary": {
+      "fr": "Financement des petites et moyennes entreprises. Conditions à vérifier auprès de la BFPME.",
+      "ar": "تمويل المؤسسات الصغرى والمتوسطة. الشروط للتثبت لدى البنك."
+    },
+    "audienceText": {
+      "fr": "Projets de taille PME.",
+      "ar": "مشاريع بحجم مؤسسة صغرى أو متوسطة."
+    },
+    "audiences": [
+      "idee_claire"
+    ],
+    "sectors": [
+      "industrie",
+      "services",
+      "tourisme",
+      "startup"
+    ],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "centre_affaires_accompagnement",
+    "name": {
+      "fr": "Accompagnement du Centre d’affaires",
+      "ar": "مرافقة مركز الأعمال"
+    },
+    "organismId": "centre_affaires",
+    "steps": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "summary": {
+      "fr": "Accompagnement personnalisé : plan d’affaires, plan de financement, aide à la constitution juridique.",
+      "ar": "مرافقة شخصية: مخطط الأعمال، مخطط التمويل، المساعدة على التأسيس القانوني."
+    },
+    "audienceText": {
+      "fr": "Tous les porteurs de projet.",
+      "ar": "كل الباعثين."
+    },
+    "audiences": [
+      "sans_idee",
+      "idee_claire",
+      "accord_prealable",
+      "activite_moins_3_ans",
+      "diplomes",
+      "tre"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "Gratuit (à vérifier)",
+      "ar": "مجاني (للتثبت)"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "pepiniere_hebergement",
+    "name": {
+      "fr": "Hébergement en pépinière d’entreprises",
+      "ar": "الاحتضان بمحضنة المؤسسات"
+    },
+    "organismId": "pepiniere",
+    "steps": [
+      "1",
+      "2",
+      "7"
+    ],
+    "summary": {
+      "fr": "Bureaux, ateliers, open space, City Lab pour les prototypes, coworking et studio visuel.",
+      "ar": "مكاتب، ورشات، فضاء مفتوح، City Lab للنماذج الأولية، فضاء عمل مشترك واستوديو مرئي."
+    },
+    "audienceText": {
+      "fr": "Startups et porteurs ayant besoin d’un espace.",
+      "ar": "المؤسسات الناشئة والباعثون الذين يحتاجون فضاء."
+    },
+    "audiences": [
+      "idee_claire",
+      "activite_moins_3_ans"
+    ],
+    "sectors": [
+      "startup",
+      "industrie",
+      "services"
+    ],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "apia_declaration",
+    "name": {
+      "fr": "Déclaration d’investissement agricole (APIA)",
+      "ar": "التصريح بالاستثمار الفلاحي"
+    },
+    "organismId": "apia",
+    "steps": [
+      "4"
+    ],
+    "summary": {
+      "fr": "Déclarer son projet agricole ou de pêche avant de demander les avantages.",
+      "ar": "التصريح بالمشروع الفلاحي أو مشروع الصيد قبل طلب الامتيازات."
+    },
+    "audienceText": {
+      "fr": "Projets agricoles et de pêche.",
+      "ar": "المشاريع الفلاحية والصيد البحري."
+    },
+    "audiences": [
+      "idee_claire"
+    ],
+    "sectors": [
+      "agriculture_peche"
+    ],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "documents": [
+      {
+        "fr": "Formulaire de déclaration (exemple, à vérifier)",
+        "ar": "استمارة التصريح (مثال، للتثبت)"
+      },
+      {
+        "fr": "Copie de la carte d’identité nationale (CIN)",
+        "ar": "نسخة من بطاقة التعريف الوطنية"
+      }
+    ],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "agriculture_peche"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "apia_primes",
+    "name": {
+      "fr": "Primes à l’investissement agricole (APIA)",
+      "ar": "منح الاستثمار الفلاحي"
+    },
+    "organismId": "apia",
+    "steps": [
+      "5"
+    ],
+    "summary": {
+      "fr": "Primes dont le taux dépend de la catégorie du projet. Voir le barème de référence.",
+      "ar": "منح تختلف نسبتها حسب صنف المشروع. انظر الجدول المرجعي."
+    },
+    "audienceText": {
+      "fr": "Projets agricoles et de pêche.",
+      "ar": "المشاريع الفلاحية والصيد البحري."
+    },
+    "audiences": [
+      "idee_claire",
+      "accord_prealable"
+    ],
+    "sectors": [
+      "agriculture_peche"
+    ],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "Selon la catégorie du projet (barème à vérifier)",
+      "ar": "حسب صنف المشروع (الجدول للتثبت)"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "agriculture_peche"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "apia_credit_foncier",
+    "name": {
+      "fr": "Crédit foncier pour les jeunes (APIA)",
+      "ar": "القرض العقاري للشباب"
+    },
+    "organismId": "apia",
+    "steps": [
+      "3",
+      "5"
+    ],
+    "summary": {
+      "fr": "Aide aux jeunes pour acquérir des terres agricoles.",
+      "ar": "مساعدة الشباب على اقتناء أراض فلاحية."
+    },
+    "audienceText": {
+      "fr": "Jeunes porteurs de projets agricoles.",
+      "ar": "الشباب باعثو المشاريع الفلاحية."
+    },
+    "audiences": [
+      "idee_claire",
+      "diplomes"
+    ],
+    "sectors": [
+      "agriculture_peche"
+    ],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "agriculture_peche"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "apii_declaration",
+    "name": {
+      "fr": "Déclaration d’investissement (APII)",
+      "ar": "التصريح بالاستثمار (وكالة النهوض بالصناعة والتجديد)"
+    },
+    "organismId": "apii",
+    "steps": [
+      "4"
+    ],
+    "summary": {
+      "fr": "Déclarer son projet industriel ou de services avant de demander les avantages.",
+      "ar": "التصريح بالمشروع الصناعي أو الخدماتي قبل طلب الامتيازات."
+    },
+    "audienceText": {
+      "fr": "Projets industriels et de services.",
+      "ar": "المشاريع الصناعية والخدماتية."
+    },
+    "audiences": [
+      "idee_claire"
+    ],
+    "sectors": [
+      "industrie",
+      "services",
+      "startup"
+    ],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "documents": [
+      {
+        "fr": "Formulaire de déclaration (exemple, à vérifier)",
+        "ar": "استمارة التصريح (مثال، للتثبت)"
+      },
+      {
+        "fr": "Copie de la carte d’identité nationale (CIN)",
+        "ar": "نسخة من بطاقة التعريف الوطنية"
+      }
+    ],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "industrie",
+          "services",
+          "startup"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "apii_prime_va",
+    "name": {
+      "fr": "Prime de valeur ajoutée (APII)",
+      "ar": "منحة القيمة المضافة"
+    },
+    "organismId": "apii",
+    "steps": [
+      "5"
+    ],
+    "summary": {
+      "fr": "Prime pour les projets des secteurs prioritaires. Voir la liste des secteurs prioritaires.",
+      "ar": "منحة لمشاريع القطاعات ذات الأولوية. انظر قائمة القطاعات ذات الأولوية."
+    },
+    "audienceText": {
+      "fr": "Projets industriels et de services dans un secteur prioritaire.",
+      "ar": "مشاريع صناعية وخدماتية في قطاع ذي أولوية."
+    },
+    "audiences": [
+      "idee_claire",
+      "accord_prealable"
+    ],
+    "sectors": [
+      "industrie",
+      "services",
+      "startup"
+    ],
+    "conditions": [
+      {
+        "fr": "Activité figurant dans la liste des secteurs prioritaires",
+        "ar": "نشاط مدرج بقائمة القطاعات ذات الأولوية"
+      }
+    ],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "Selon le barème en vigueur (à vérifier)",
+      "ar": "حسب الجدول الجاري به العمل (للتثبت)"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "industrie",
+          "services",
+          "startup"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "apii_prime_dev_regional",
+    "name": {
+      "fr": "Prime de développement régional (APII)",
+      "ar": "منحة التنمية الجهوية"
+    },
+    "organismId": "apii",
+    "steps": [
+      "5"
+    ],
+    "summary": {
+      "fr": "Prime pour les projets situés dans une zone de développement régional (groupe 2 à Mahdia : Chorbane, Ouled Chamekh, Souassi, Hebira…).",
+      "ar": "منحة للمشاريع المنتصبة بمناطق التنمية الجهوية (المجموعة 2 بالمهدية: الشربان، أولاد الشامخ، السواسي، هبيرة…)."
+    },
+    "audienceText": {
+      "fr": "Projets industriels et de services situés dans une zone de développement régional.",
+      "ar": "مشاريع صناعية وخدماتية منتصبة بمنطقة تنمية جهوية."
+    },
+    "audiences": [
+      "idee_claire",
+      "accord_prealable"
+    ],
+    "sectors": [
+      "industrie",
+      "services",
+      "startup"
+    ],
+    "conditions": [
+      {
+        "fr": "Projet situé dans une délégation classée zone de développement régional (liste à vérifier)",
+        "ar": "مشروع منتصب بمعتمدية مصنفة منطقة تنمية جهوية (القائمة للتثبت)"
+      }
+    ],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "Selon le groupe de la zone (barème à vérifier)",
+      "ar": "حسب مجموعة المنطقة (الجدول للتثبت)"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "industrie",
+          "services",
+          "startup"
+        ]
+      },
+      {
+        "question": "delegation",
+        "operator": "any",
+        "values": [
+          "chorbane",
+          "ouled_chamekh",
+          "essouassi",
+          "hebira"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "ona_accompagnement",
+    "name": {
+      "fr": "Accompagnement des artisans (ONA)",
+      "ar": "مرافقة الحرفيين"
+    },
+    "organismId": "ona",
+    "steps": [
+      "1",
+      "4",
+      "5",
+      "7"
+    ],
+    "summary": {
+      "fr": "Formations, pépinière, centre de design et d’innovation, participation aux foires.",
+      "ar": "تكوين، محضنة، مركز التصميم والتجديد، المشاركة في المعارض."
+    },
+    "audienceText": {
+      "fr": "Artisans et porteurs de projets d’artisanat.",
+      "ar": "الحرفيون وباعثو مشاريع الصناعات التقليدية."
+    },
+    "audiences": [
+      "idee_claire",
+      "activite_moins_3_ans"
+    ],
+    "sectors": [
+      "artisanat"
+    ],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "sector",
+        "operator": "any",
+        "values": [
+          "artisanat"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "guichet_unique_creation",
+    "name": {
+      "fr": "Création de l’entreprise au guichet unique",
+      "ar": "تأسيس المؤسسة لدى الشباك الموحد"
+    },
+    "organismId": "guichet_unique",
+    "steps": [
+      "6"
+    ],
+    "summary": {
+      "fr": "Toutes les formalités de création au même endroit : recette des finances, contrôle des impôts, registre, douane.",
+      "ar": "كل إجراءات التأسيس في مكان واحد: القباضة المالية، مراقبة الأداءات، السجل، الديوانة."
+    },
+    "audienceText": {
+      "fr": "Porteurs prêts à immatriculer leur entreprise.",
+      "ar": "الباعثون المستعدون لتسجيل مؤسستهم."
+    },
+    "audiences": [
+      "accord_prealable"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "Frais selon la forme juridique (à vérifier)",
+      "ar": "معاليم حسب الشكل القانوني (للتثبت)"
+    },
+    "documents": [
+      {
+        "fr": "Copie de la carte d’identité nationale (CIN)",
+        "ar": "نسخة من بطاقة التعريف الوطنية"
+      },
+      {
+        "fr": "Statuts (pour une société)",
+        "ar": "العقد التأسيسي (بالنسبة للشركة)"
+      },
+      {
+        "fr": "Justificatif du local (exemple, à vérifier)",
+        "ar": "ما يثبت المحل (مثال، للتثبت)"
+      }
+    ],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "tre_importation",
+    "name": {
+      "fr": "Tunisiens résidant à l’étranger : importation de matériel",
+      "ar": "التونسيون المقيمون بالخارج: توريد المعدات"
+    },
+    "organismId": "guichet_unique",
+    "steps": [
+      "4",
+      "5"
+    ],
+    "summary": {
+      "fr": "La présentation cite des conditions d’importation de matériel pour les Tunisiens résidant à l’étranger. Conditions complètes à récupérer.",
+      "ar": "تذكر الوثيقة شروطا لتوريد المعدات بالنسبة للتونسيين المقيمين بالخارج. الشروط الكاملة للاستكمال."
+    },
+    "audienceText": {
+      "fr": "Tunisiens résidant à l’étranger.",
+      "ar": "التونسيون المقيمون بالخارج."
+    },
+    "audiences": [
+      "tre"
+    ],
+    "sectors": [],
+    "conditions": [],
+    "duration": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "amount": {
+      "fr": "À vérifier auprès de l’organisme",
+      "ar": "للتثبت لدى الهيكل"
+    },
+    "documents": [],
+    "howTo": {
+      "fr": "",
+      "ar": ""
+    },
+    "eligibility": [
+      {
+        "question": "situation",
+        "operator": "any",
+        "values": [
+          "tre"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  }
+]

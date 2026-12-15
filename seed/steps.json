@@ -1,0 +1,88 @@
+[
+  {
+    "id": "1",
+    "icon": "idea",
+    "title": { "fr": "Idée et formulation du projet", "ar": "الفكرة وصياغة المشروع" },
+    "summary": { "fr": "Trouver et préciser votre idée : quoi produire ou vendre, pour qui, et pourquoi cela peut marcher.", "ar": "إيجاد فكرتك وتدقيقها: ماذا ستنتج أو تبيع، لمن، ولماذا يمكن أن تنجح." },
+    "todo": [
+      { "fr": "Décrire votre idée en quelques phrases.", "ar": "صف فكرتك في بضع جمل." },
+      { "fr": "Suivre une formation pour mûrir l’idée (MORAINE, BIP).", "ar": "تابع تكوينا لإنضاج الفكرة (MORAINE، BIP)." },
+      { "fr": "Parler de votre idée à un conseiller de l’Espace Initiative ou du Centre d’affaires.", "ar": "تحدث عن فكرتك مع مستشار في فضاء المبادرة أو مركز الأعمال." }
+    ],
+    "organismIds": ["espace_initiative", "centre_affaires", "pepiniere"],
+    "nextAction": { "fr": "Prenez contact avec l’Espace Initiative pour connaître la prochaine session de formation.", "ar": "اتصل بفضاء المبادرة لمعرفة موعد الدورة التكوينية القادمة." }
+  },
+  {
+    "id": "2",
+    "icon": "plan",
+    "title": { "fr": "Plan d’affaires (étude de faisabilité)", "ar": "مخطط الأعمال (دراسة الجدوى)" },
+    "summary": { "fr": "Préparer le plan d’affaires que vous présenterez aux financeurs : marché, coûts, recettes, besoin de financement.", "ar": "إعداد مخطط الأعمال الذي ستقدمه للممولين: السوق، التكاليف، المداخيل، حاجيات التمويل." },
+    "todo": [
+      { "fr": "Étudier votre marché et vos concurrents.", "ar": "ادرس السوق والمنافسين." },
+      { "fr": "Chiffrer l’investissement et les charges.", "ar": "احسب كلفة الاستثمار والأعباء." },
+      { "fr": "Faire relire votre plan d’affaires par un conseiller.", "ar": "اطلب من مستشار مراجعة مخطط أعمالك." }
+    ],
+    "organismIds": ["espace_initiative", "centre_affaires", "pepiniere"],
+    "nextAction": { "fr": "Quand votre plan d’affaires est prêt, passez à l’étape du financement.", "ar": "عندما يصبح مخطط أعمالك جاهزا، انتقل إلى مرحلة التمويل." }
+  },
+  {
+    "id": "3",
+    "icon": "money",
+    "title": { "fr": "Structure financière (financement)", "ar": "الهيكلة المالية (التمويل)" },
+    "summary": { "fr": "Trouver le financement : crédit, apport personnel, fonds de financement.", "ar": "إيجاد التمويل: قرض، مساهمة شخصية، صناديق تمويل." },
+    "todo": [
+      { "fr": "Présenter votre plan d’affaires à un financeur (BTS, BFPME, banque, association de développement).", "ar": "قدم مخطط أعمالك لممول (البنك التونسي للتضامن، بنك تمويل المؤسسات الصغرى والمتوسطة، بنك، جمعية تنموية)." },
+      { "fr": "Vérifier comment financer votre apport personnel.", "ar": "تثبت من طريقة تمويل مساهمتك الشخصية." }
+    ],
+    "organismIds": ["bts", "bfpme", "espace_initiative"],
+    "nextAction": { "fr": "Après l’accord de financement, déclarez votre investissement.", "ar": "بعد الموافقة على التمويل، صرح باستثمارك." }
+  },
+  {
+    "id": "4",
+    "icon": "stamp",
+    "title": { "fr": "Déclaration d’investissement", "ar": "التصريح بالاستثمار" },
+    "summary": { "fr": "Déclarer votre projet auprès de l’organisme de votre secteur.", "ar": "التصريح بمشروعك لدى الهيكل الخاص بقطاعك." },
+    "todo": [
+      { "fr": "Identifier l’organisme de votre secteur (APII, APIA, CRDA, ONTT, ONA, ANME).", "ar": "حدد الهيكل الخاص بقطاعك (APII، APIA، CRDA، ONTT، ONA، ANME)." },
+      { "fr": "Déposer la déclaration d’investissement.", "ar": "قدم التصريح بالاستثمار." }
+    ],
+    "organismIds": ["apii", "apia", "crda", "ontt", "ona", "anme"],
+    "nextAction": { "fr": "Renseignez-vous sur les avantages et primes auxquels votre projet peut prétendre.", "ar": "استعلم عن الامتيازات والمنح التي يمكن أن ينتفع بها مشروعك." }
+  },
+  {
+    "id": "5",
+    "icon": "gift",
+    "title": { "fr": "Avantages et incitations", "ar": "الامتيازات والحوافز" },
+    "summary": { "fr": "Connaître les avantages fiscaux et financiers : primes d’investissement, prime de développement régional, etc.", "ar": "معرفة الامتيازات الجبائية والمالية: منح الاستثمار، منحة التنمية الجهوية، إلخ." },
+    "todo": [
+      { "fr": "Vérifier si votre délégation est une zone de développement régional.", "ar": "تثبت إن كانت معتمديتك ضمن مناطق التنمية الجهوية." },
+      { "fr": "Vérifier si votre activité fait partie des secteurs prioritaires.", "ar": "تثبت إن كان نشاطك ضمن القطاعات ذات الأولوية." }
+    ],
+    "organismIds": ["apii", "apia", "crda", "ontt", "ona", "anme"],
+    "nextAction": { "fr": "Choisissez ensuite la forme juridique de votre entreprise.", "ar": "اختر بعد ذلك الشكل القانوني لمؤسستك." }
+  },
+  {
+    "id": "6",
+    "icon": "scale",
+    "title": { "fr": "Forme juridique", "ar": "الشكل القانوني" },
+    "summary": { "fr": "Choisir la forme juridique et immatriculer l’entreprise au guichet unique.", "ar": "اختيار الشكل القانوني وتسجيل المؤسسة لدى الشباك الموحد." },
+    "todo": [
+      { "fr": "Choisir la forme juridique (personne physique, société…).", "ar": "اختر الشكل القانوني (شخص طبيعي، شركة…)." },
+      { "fr": "Faire les formalités au guichet unique : recette des finances, contrôle des impôts, registre (tribunal de première instance), douane.", "ar": "قم بالإجراءات لدى الشباك الموحد: القباضة المالية، مراقبة الأداءات، السجل (المحكمة الابتدائية)، الديوانة." }
+    ],
+    "organismIds": ["guichet_unique", "centre_affaires"],
+    "nextAction": { "fr": "Une fois l’entreprise immatriculée, préparez le démarrage de l’activité.", "ar": "بعد تسجيل المؤسسة، استعد لانطلاق النشاط." }
+  },
+  {
+    "id": "7",
+    "icon": "rocket",
+    "title": { "fr": "Démarrage de l’activité", "ar": "انطلاق النشاط" },
+    "summary": { "fr": "Démarrer et réussir les premières années : formation à la gestion, accompagnement, suivi.", "ar": "الانطلاق والنجاح في السنوات الأولى: تكوين في التصرف، مرافقة، متابعة." },
+    "todo": [
+      { "fr": "Suivre une formation à la gestion (GERME).", "ar": "تابع تكوينا في التصرف (GERME)." },
+      { "fr": "Demander l’accompagnement et les visites de suivi.", "ar": "اطلب المرافقة وزيارات المتابعة." }
+    ],
+    "organismIds": ["espace_initiative", "apii", "apia", "office_developpement", "crda", "ona", "ontt", "dr_commerce"],
+    "nextAction": { "fr": "Restez en contact avec l’Espace Initiative pour le suivi pendant les 3 premières années.", "ar": "ابق على اتصال بفضاء المبادرة للمتابعة خلال السنوات الثلاث الأولى." }
+  }
+]

@@ -1,0 +1,689 @@
+[
+  {
+    "id": "espace_initiative",
+    "acronym": "ANETI",
+    "name": {
+      "fr": "Espace Initiative (ANETI)",
+      "ar": "فضاء المبادرة (الوكالة الوطنية للتشغيل والعمل المستقل)"
+    },
+    "description": {
+      "fr": "Informe, forme et accompagne les personnes qui veulent créer leur projet. Reçoit les demandes de certains mécanismes de financement de l’apport personnel.",
+      "ar": "يعلم ويكون ويرافق الراغبين في بعث مشاريعهم. يتلقى مطالب بعض آليات تمويل المساهمة الشخصية."
+    },
+    "services": [
+      {
+        "fr": "Formations MORAINE, BIP, CREE, GERME",
+        "ar": "تكوينات MORAINE، BIP، CREE، GERME"
+      },
+      {
+        "fr": "Stage pratique en milieu professionnel (SPE)",
+        "ar": "تربص تطبيقي في الوسط المهني (SPE)"
+      },
+      {
+        "fr": "Bourse d’accompagnement et visites de suivi",
+        "ar": "منحة المرافقة وزيارات المتابعة"
+      }
+    ],
+    "steps": [
+      "1",
+      "2",
+      "3",
+      "7"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Avenue Bechir Sfar, BP 24, 5100 Mahdia",
+        "ar": "شارع البشير صفر، ص.ب 24، 5100 المهدية"
+      },
+      "phone": "73 696 313",
+      "email": "ee.mahdia@emploi.nat.tn",
+      "website": "https://www.emploi.nat.tn",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Annuaire officiel ANETI (mis à jour le 03/02/2026) : https://www.emploi.nat.tn/fo/Fr/global.php?page=49&gouv=53 Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "bureau_emploi",
+    "acronym": "",
+    "name": {
+      "fr": "Bureau de l’emploi et du travail indépendant",
+      "ar": "مكتب التشغيل والعمل المستقل"
+    },
+    "description": {
+      "fr": "Informe sur les programmes d’emploi et les formations à la création d’entreprise.",
+      "ar": "يعلم حول برامج التشغيل والتكوينات في بعث المؤسسات."
+    },
+    "services": [
+      {
+        "fr": "Formations à la création d’entreprise",
+        "ar": "تكوينات في بعث المؤسسات"
+      }
+    ],
+    "steps": [
+      "1",
+      "7"
+    ],
+    "contact": {
+      "address": {
+        "fr": "",
+        "ar": ""
+      },
+      "phone": "",
+      "email": "",
+      "website": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      },
+      "mapUrl": ""
+    },
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "centre_affaires",
+    "acronym": "",
+    "name": {
+      "fr": "Centre d’affaires de Mahdia",
+      "ar": "مركز الأعمال بالمهدية"
+    },
+    "description": {
+      "fr": "Accompagnement personnalisé des porteurs de projet : plan d’affaires, plan de financement, aide à la constitution juridique.",
+      "ar": "مرافقة شخصية للباعثين: مخطط الأعمال، مخطط التمويل، المساعدة على التأسيس القانوني."
+    },
+    "services": [
+      {
+        "fr": "Accompagnement personnalisé",
+        "ar": "مرافقة شخصية"
+      },
+      {
+        "fr": "Plan de financement",
+        "ar": "مخطط التمويل"
+      },
+      {
+        "fr": "Aide à la constitution juridique",
+        "ar": "المساعدة على التأسيس القانوني"
+      }
+    ],
+    "steps": [
+      "1",
+      "2",
+      "6"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Avenue du 2 Mars, immeuble Chatti, 1er étage (au-dessus de la banque ATB), 5100 Mahdia",
+        "ar": "شارع 2 مارس، عمارة الشطي، الطابق الأول (فوق بنك ATB)، 5100 المهدية"
+      },
+      "phone": "73 681 077",
+      "email": "ca-mahdia@tunet.tn",
+      "website": "",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Réseau des centres d’affaires (CAIPE) : http://caipe.tunisieindustrie.nat.tn/-Le-Reseau-des-Centres-.html et annuaire ween.tn. Autres numéros cités : 73 681 004, 73 681 005. Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "pepiniere",
+    "acronym": "APII",
+    "name": {
+      "fr": "Pépinière d’entreprises de Mahdia (APII)",
+      "ar": "محضنة المؤسسات بالمهدية (وكالة النهوض بالصناعة والتجديد)"
+    },
+    "description": {
+      "fr": "Héberge et accompagne les jeunes entreprises et les startups.",
+      "ar": "تحتضن وترافق المؤسسات الناشئة."
+    },
+    "services": [
+      {
+        "fr": "Bureaux et ateliers",
+        "ar": "مكاتب وورشات"
+      },
+      {
+        "fr": "Open space et coworking",
+        "ar": "فضاء مفتوح وعمل مشترك"
+      },
+      {
+        "fr": "City Lab (prototypes)",
+        "ar": "City Lab (نماذج أولية)"
+      },
+      {
+        "fr": "Studio visuel",
+        "ar": "استوديو مرئي"
+      }
+    ],
+    "steps": [
+      "1",
+      "2",
+      "7"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Campus universitaire de l’ISET, avenue El Mourouj, Hiboun, 5111 Mahdia",
+        "ar": "المركب الجامعي بالمعهد العالي للدراسات التكنولوجية، شارع المروج، هيبون، 5111 المهدية"
+      },
+      "phone": "73 682 193",
+      "email": "pe.mahdia@apii.tn",
+      "website": "",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Réseau national des pépinières d’entreprises (APII) : http://www.tunisieindustrie.nat.tn/pepinieres/nospep.asp?gvt=15 Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "apii",
+    "acronym": "APII",
+    "name": {
+      "fr": "Agence de promotion de l’industrie et de l’innovation",
+      "ar": "وكالة النهوض بالصناعة والتجديد"
+    },
+    "description": {
+      "fr": "Reçoit les déclarations d’investissement des projets industriels et de services, et informe sur les primes.",
+      "ar": "تتلقى التصاريح بالاستثمار لمشاريع الصناعة والخدمات وتعلم حول المنح."
+    },
+    "services": [
+      {
+        "fr": "Déclaration d’investissement",
+        "ar": "التصريح بالاستثمار"
+      },
+      {
+        "fr": "Information sur les primes et avantages",
+        "ar": "الإعلام حول المنح والامتيازات"
+      }
+    ],
+    "steps": [
+      "4",
+      "5",
+      "7"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Avenue du 2 Mars, immeuble Ben Abdallah, 2e étage, 5100 Mahdia",
+        "ar": "شارع 2 مارس، عمارة بن عبد الله، الطابق الثاني، 5100 المهدية"
+      },
+      "phone": "73 680 527",
+      "email": "dr.mahdia@apii.tn",
+      "website": "https://www.tunisieindustrie.nat.tn",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Site de l’APII, page du gouvernorat de Mahdia : https://www.tunisieindustrie.nat.tn/fr/doc.asp?docid=597&mcat=13&mrub=105. Une autre page de l’APII cite le 70 162 815. Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "apia",
+    "acronym": "APIA",
+    "name": {
+      "fr": "Agence de promotion des investissements agricoles",
+      "ar": "وكالة النهوض بالاستثمارات الفلاحية"
+    },
+    "description": {
+      "fr": "Reçoit les déclarations d’investissement agricole et de pêche, et accorde des primes selon la catégorie du projet.",
+      "ar": "تتلقى التصاريح بالاستثمار الفلاحي والصيد البحري وتسند منحا حسب صنف المشروع."
+    },
+    "services": [
+      {
+        "fr": "Déclaration d’investissement agricole",
+        "ar": "التصريح بالاستثمار الفلاحي"
+      },
+      {
+        "fr": "Primes d’investissement",
+        "ar": "منح الاستثمار"
+      },
+      {
+        "fr": "Crédit foncier pour les jeunes",
+        "ar": "القرض العقاري للشباب"
+      }
+    ],
+    "steps": [
+      "4",
+      "5",
+      "7"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Rue du 2 Mars 1934, immeuble Société Foncière, 5100 Mahdia",
+        "ar": "نهج 2 مارس 1934، عمارة الشركة العقارية، 5100 المهدية"
+      },
+      "phone": "73 694 500",
+      "email": "dr.mahdia@apia.com.tn",
+      "website": "https://www.apia.com.tn",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Site officiel de l’APIA : https://www.apia.com.tn/presentation.html Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "crda",
+    "acronym": "CRDA",
+    "name": {
+      "fr": "Commissariat régional au développement agricole de Mahdia",
+      "ar": "المندوبية الجهوية للتنمية الفلاحية بالمهدية"
+    },
+    "description": {
+      "fr": "Accompagne les projets agricoles au niveau régional.",
+      "ar": "ترافق المشاريع الفلاحية على المستوى الجهوي."
+    },
+    "services": [],
+    "steps": [
+      "4",
+      "5",
+      "7"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Hiboun, 5119 Mahdia",
+        "ar": "هيبون، 5119 المهدية"
+      },
+      "phone": "73 671 053",
+      "email": "crda.mahdia@iresa.agrinet.tn",
+      "website": "http://www.crda-mahdia.agrinet.tn",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Site du CRDA de Mahdia : http://www.crda-mahdia.agrinet.tn/?page_id=49 et annuaire des administrations (tunisie.gov.tn). Standard vocal cité : 73 670 640. Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "ona",
+    "acronym": "ONA",
+    "name": {
+      "fr": "Office national de l’artisanat",
+      "ar": "الديوان الوطني للصناعات التقليدية"
+    },
+    "description": {
+      "fr": "Accompagne les artisans : formations, pépinière, centre de design et d’innovation, foires.",
+      "ar": "يرافق الحرفيين: تكوين، محضنة، مركز التصميم والتجديد، معارض."
+    },
+    "services": [
+      {
+        "fr": "Formations",
+        "ar": "تكوين"
+      },
+      {
+        "fr": "Pépinière",
+        "ar": "محضنة"
+      },
+      {
+        "fr": "Centre de design et d’innovation",
+        "ar": "مركز التصميم والتجديد"
+      },
+      {
+        "fr": "Foires et salons",
+        "ar": "معارض"
+      }
+    ],
+    "steps": [
+      "4",
+      "5",
+      "7"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Rue Zouila, 5100 Mahdia (délégation régionale)",
+        "ar": "نهج زويلة، 5100 المهدية (المندوبية الجهوية)"
+      },
+      "phone": "73 690 029",
+      "email": "",
+      "website": "https://artisanat.nat.tn",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Liste officielle des délégations régionales de l’ONA : https://artisanat.nat.tn/services/delegations/delegations Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "ontt",
+    "acronym": "ONTT",
+    "name": {
+      "fr": "Office national du tourisme tunisien",
+      "ar": "الديوان الوطني التونسي للسياحة"
+    },
+    "description": {
+      "fr": "Reçoit les déclarations et informe sur les avantages des projets touristiques.",
+      "ar": "يتلقى التصاريح ويعلم حول امتيازات المشاريع السياحية."
+    },
+    "services": [],
+    "steps": [
+      "4",
+      "5",
+      "7"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Avenue Tahar Sfar, Corniche 2, 5100 Mahdia (commissariat régional)",
+        "ar": "شارع الطاهر صفر، الكورنيش 2، 5100 المهدية (المندوبية الجهوية)"
+      },
+      "phone": "73 682 220",
+      "email": "",
+      "website": "https://www.ontt.tn",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Annuaires petitfute.co.uk et ween.tn. L’ancienne page officielle de l’ONTT indique avenue du 2 Mars 1934, 73 680 000 : adresse probablement ancienne. Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "anme",
+    "acronym": "ANME",
+    "name": {
+      "fr": "Agence nationale pour la maîtrise de l’énergie",
+      "ar": "الوكالة الوطنية للتحكم في الطاقة"
+    },
+    "description": {
+      "fr": "Informe sur les avantages des projets d’économie d’énergie et d’énergies renouvelables.",
+      "ar": "تعلم حول امتيازات مشاريع الاقتصاد في الطاقة والطاقات المتجددة."
+    },
+    "services": [],
+    "steps": [
+      "4",
+      "5"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Siège national : Cité administrative Montplaisir, avenue du Japon, Tunis (pas d’antenne trouvée à Mahdia)",
+        "ar": "المقر الوطني: المركب الإداري مونبليزير، شارع اليابان، تونس (لم يتم العثور على فرع بالمهدية)"
+      },
+      "phone": "",
+      "email": "",
+      "website": "https://www.anme.tn",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Document de stratégie énergétique ANME/GIZ 2014 et annuaire UN Global Compact. Téléphone non trouvé : à compléter. Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "bts",
+    "acronym": "BTS",
+    "name": {
+      "fr": "Banque tunisienne de solidarité",
+      "ar": "البنك التونسي للتضامن"
+    },
+    "description": {
+      "fr": "Finance les petits projets et gère des mécanismes de financement de l’apport personnel.",
+      "ar": "يمول المشاريع الصغرى ويتصرف في آليات تمويل المساهمة الشخصية."
+    },
+    "services": [
+      {
+        "fr": "Crédits pour petits projets",
+        "ar": "قروض للمشاريع الصغرى"
+      },
+      {
+        "fr": "Mécanismes d’apport personnel",
+        "ar": "آليات المساهمة الشخصية"
+      }
+    ],
+    "steps": [
+      "3"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Agence de Mahdia : avenue du 2 Mars 1934, 5100 Mahdia",
+        "ar": "فرع المهدية: شارع 2 مارس 1934، 5100 المهدية"
+      },
+      "phone": "70 282 896",
+      "email": "agence.mahdia@bts.com.tn",
+      "website": "https://www.bts.com.tn",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Site officiel de la BTS, liste des agences : https://www.bts.com.tn/agences. Standard central : 71 844 040. Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "bfpme",
+    "acronym": "BFPME",
+    "name": {
+      "fr": "Banque de financement des petites et moyennes entreprises",
+      "ar": "بنك تمويل المؤسسات الصغرى والمتوسطة"
+    },
+    "description": {
+      "fr": "Finance les petites et moyennes entreprises.",
+      "ar": "يمول المؤسسات الصغرى والمتوسطة."
+    },
+    "services": [],
+    "steps": [
+      "3"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Avenue du 2 Mars 1934, immeuble Chelaifa, 2e étage, app. 203, 5100 Mahdia",
+        "ar": "شارع 2 مارس 1934، عمارة شليفة، الطابق الثاني، شقة 203، 5100 المهدية"
+      },
+      "phone": "73 653 810",
+      "email": "mahdia@bfpme.com.tn",
+      "website": "https://www.bfpme.com.tn",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Site officiel de la BFPME, réseau des agences : https://www.bfpme.com.tn/fr/reseau Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "guichet_unique",
+    "acronym": "",
+    "name": {
+      "fr": "Guichet unique",
+      "ar": "الشباك الموحد"
+    },
+    "description": {
+      "fr": "Regroupe les formalités de création d’entreprise.",
+      "ar": "يجمع إجراءات بعث المؤسسة."
+    },
+    "services": [
+      {
+        "fr": "Recette des finances",
+        "ar": "القباضة المالية"
+      },
+      {
+        "fr": "Contrôle des impôts",
+        "ar": "مراقبة الأداءات"
+      },
+      {
+        "fr": "Registre (tribunal de première instance)",
+        "ar": "السجل (المحكمة الابتدائية)"
+      },
+      {
+        "fr": "Douane",
+        "ar": "الديوانة"
+      }
+    ],
+    "steps": [
+      "6"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Direction régionale de l’APII : avenue du 2 Mars, immeuble Ben Abdallah, 2e étage, 5100 Mahdia",
+        "ar": "الإدارة الجهوية لوكالة النهوض بالصناعة والتجديد: شارع 2 مارس، عمارة بن عبد الله، الطابق الثاني، 5100 المهدية"
+      },
+      "phone": "73 680 527",
+      "email": "dr.mahdia@apii.tn",
+      "website": "https://www.tunisieindustrie.nat.tn",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Guichet unique de l’APII à Mahdia : https://investintunisia.tn/en/mahdia/ ; coordonnées : https://www.tunisieindustrie.nat.tn/fr/doc.asp?docid=597&mcat=13&mrub=105 Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "dr_commerce",
+    "acronym": "",
+    "name": {
+      "fr": "Direction régionale du commerce de Mahdia",
+      "ar": "الإدارة الجهوية للتجارة بالمهدية"
+    },
+    "description": {
+      "fr": "Autorisations et informations pour les activités commerciales.",
+      "ar": "تراخيص ومعلومات حول الأنشطة التجارية."
+    },
+    "services": [],
+    "steps": [
+      "7"
+    ],
+    "contact": {
+      "address": {
+        "fr": "Rue Taïeb Mhiri, 5100 Mahdia",
+        "ar": "نهج الطيب المهيري، 5100 المهدية"
+      },
+      "phone": "73 695 754",
+      "email": "",
+      "website": "",
+      "mapUrl": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      }
+    },
+    "verification": {
+      "source": "Site du ministère du Commerce : http://www.commerce.gov.tn/ar/Fr/organisation-du-ministere_11_4. L’annuaire ween.tn indique avenue Ali Belahouane, 73 671 057. Coordonnées relevées le 15/12/2026 sur des sources publiques, à confirmer par l’organisme.",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  },
+  {
+    "id": "office_developpement",
+    "acronym": "",
+    "name": {
+      "fr": "Office de développement régional (à préciser)",
+      "ar": "ديوان التنمية الجهوية (للتدقيق)"
+    },
+    "description": {
+      "fr": "Cité à l’étape du démarrage dans la présentation. Nom exact et rôle à confirmer.",
+      "ar": "مذكور في مرحلة انطلاق النشاط. الاسم الدقيق والدور للتأكيد."
+    },
+    "services": [],
+    "steps": [
+      "7"
+    ],
+    "contact": {
+      "address": {
+        "fr": "",
+        "ar": ""
+      },
+      "phone": "",
+      "email": "",
+      "website": "",
+      "hours": {
+        "fr": "",
+        "ar": ""
+      },
+      "mapUrl": ""
+    },
+    "verification": {
+      "source": "Présentation « الأيام المحلية لدفع التنمية والاستثمار », délégation de Ksour Essaf",
+      "date": null,
+      "status": "a_verifier",
+      "reviewEveryDays": 180
+    },
+    "active": true
+  }
+]
