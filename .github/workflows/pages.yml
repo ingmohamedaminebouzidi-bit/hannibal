@@ -33,6 +33,9 @@ jobs:
           mkdir -p site
           cp dist/index.html site/index.html
           touch site/.nojekyll
+      - name: Vérifier que GitHub Pages est activé (Source : GitHub Actions)
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
