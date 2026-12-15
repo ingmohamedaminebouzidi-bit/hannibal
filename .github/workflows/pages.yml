@@ -32,6 +32,7 @@ jobs:
         run: |
           mkdir -p site
           cp dist/index.html site/index.html
+          mkdir -p site/qr && cp docs/qr/* site/qr/
           touch site/.nojekyll
       - name: "Vérifier que GitHub Pages est activé (source GitHub Actions)"
         if: github.event_name != 'pull_request'
