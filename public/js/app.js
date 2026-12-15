@@ -64,7 +64,7 @@ function applyPrefs() {
   root.dataset.text = local.get(KEYS.text, 'm');
   root.dataset.contrast = local.get(KEYS.contrast, false) ? 'high' : 'normal';
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.content = root.dataset.contrast === 'high' ? '#000000' : '#0b5d73';
+  if (meta) meta.content = root.dataset.contrast === 'high' ? '#000000' : '#080d12';
 }
 
 function renderShell() {
@@ -88,6 +88,7 @@ function renderShell() {
       }, t('contrast'))));
 
   const header = h('header', { class: 'topbar' },
+    stateLogo(),
     h('a', { href: '#/', class: 'brand' },
       logo(),
       h('span', null, t('appName'), h('small', null, t('region')))),
@@ -130,6 +131,19 @@ function renderShell() {
 function logo() {
   // Logo : cuirasse punique de Ksour Essaf (public/icons/logo-96.png).
   return h('img', { class: 'logo', src: (STATIC && STATIC.logo) || '/icons/logo-96.png', alt: '', width: '34', height: '34' });
+}
+
+function stateLogo() {
+  // Logo officiel de l'État : affiché seulement si l'administrateur l'active dans les paramètres
+  // ET si le fichier public/icons/logo-etat.png a été déposé (jamais dans la démo statique).
+  const s = state.content && C().settings;
+  if (STATIC || !s || !s.showStateLogo) return null;
+  const img = h('img', {
+    class: 'state-logo', src: '/icons/logo-etat.png', width: '34', height: '34',
+    alt: state.lang === 'ar' ? 'الجمهورية التونسية' : 'République tunisienne',
+    onerror: () => { img.closest('.state-slot')?.remove(); },
+  });
+  return h('span', { class: 'state-slot' }, img, h('span', { class: 'state-sep', 'aria-hidden': 'true' }));
 }
 
 function updateNav(key) {

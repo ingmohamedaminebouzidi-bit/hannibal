@@ -165,6 +165,7 @@ export const COLLECTIONS = {
       { key: 'audiences', type: 'options', required: true, label: L('Publics (pour les filtres du catalogue)', 'الفئات (لتصفية الدليل)') },
       { key: 'disclaimer', type: 'i18n', multiline: true, required: true, label: L('Avertissement affiché', 'تنبيه') },
       { key: 'defaultReviewDays', type: 'number', min: 7, max: 1095, required: true, label: L('Revue des fiches par défaut (jours)', 'مراجعة البطاقات (أيام)') },
+      { key: 'showStateLogo', type: 'bool', label: L('Afficher le logo de l’État dans l’en-tête (fichier public/icons/logo-etat.png, à fournir par l’autorité compétente)', 'عرض شعار الدولة في أعلى الصفحة') },
     ],
   },
 };

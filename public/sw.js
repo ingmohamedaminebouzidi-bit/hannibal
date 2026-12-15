@@ -1,6 +1,6 @@
 // Service worker : l'application fonctionne hors ligne et sur réseau faible.
 // Changer CACHE_VERSION à chaque déploiement de fichiers statiques.
-const CACHE_VERSION = 'om-v2';
+const CACHE_VERSION = 'om-v3';
 const SHELL = [
   '/', '/index.html', '/css/app.css', '/js/app.js', '/js/ui.js', '/js/i18n.js', '/js/schema.js', '/js/engine.js',
   '/manifest.webmanifest', '/icons/logo-96.png', '/icons/icon-192.png',

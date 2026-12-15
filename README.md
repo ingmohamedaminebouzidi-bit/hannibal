@@ -220,6 +220,12 @@ validées et historisées), ou partez d'un export JSON.
 - **Un texte de l'interface** : `public/js/i18n.js` (public) ou le dictionnaire `A` en tête de
   `public/admin/admin.js` (administration).
 
+### Thème et logos
+
+- Thème sombre défini par les variables CSS en tête de `public/css/app.css` (`--bg`, `--surface`, `--primary` = or du logo, `--on-primary` = texte posé sur l'or). Le mode « contraste élevé » et l'impression (fond blanc) ont leurs propres valeurs.
+- Logo de l'application : `public/icons/logo-source.jpg` → `node scripts/make-icons.js` régénère les icônes.
+- Logo de l'État : déposer le fichier officiel (fourni ou autorisé par l'autorité compétente) dans `public/icons/logo-etat.png` (carré, fond transparent), puis cocher « Afficher le logo de l'État » dans **Administration → Paramètres**. Il s'affiche à gauche du logo Hannibal. Il n'apparaît jamais dans la démo statique (`npm run build:demo`), qui n'est pas un site officiel.
+
 ## 5. API
 
 | Méthode | Chemin | Accès |

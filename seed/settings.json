@@ -54,5 +54,6 @@
     "fr": "Orientation indicative. Les montants, durées et conditions sont donnés à titre d’exemple : confirmez-les toujours auprès de l’organisme. Cette plateforme ne reçoit ni ne traite aucun dossier.",
     "ar": "توجيه أولي. المبالغ والمدد والشروط مقدمة على سبيل المثال: تثبت منها دائما لدى الهيكل المعني. هذه المنصة لا تتلقى ولا تعالج أي ملف."
   },
-  "defaultReviewDays": 180
+  "defaultReviewDays": 180,
+  "showStateLogo": false
 }
