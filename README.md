@@ -2,6 +2,8 @@
 
 <img src="public/icons/icon-192.png" alt="Logo Hannibal : cuirasse punique de Ksour Essaf" width="96">
 
+**Démo en ligne (partie publique) :** https://ingmohamedaminebouzidi-bit.github.io/hannibal/ — code QR : [`docs/qr/qr-hannibal-affiche.png`](docs/qr/qr-hannibal-affiche.png)
+
 Première version (questionnaire, base de connaissances, espace d'administration) de la
 plateforme décrite dans le cahier des charges « Plateforme d'orientation des porteurs de
 projet (Mahdia) ».
