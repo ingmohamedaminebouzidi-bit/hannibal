@@ -36,6 +36,8 @@ jobs:
       - name: "Vérifier que GitHub Pages est activé (source GitHub Actions)"
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
